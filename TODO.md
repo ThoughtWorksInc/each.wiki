@@ -10,7 +10,7 @@
 * 在所有源文件顶部增加版权申明的注释
 * 在`build.sbt`中增加版权相关配置
 
-有兴趣的同学请直接把 #4 分配给自己。
+有兴趣的同学请直接把 https://github.com/ThoughtWorks-Xi-an-Scala-Camp/scalaz-monad-factory/issues/4 分配给自己。
 
 ### 撰写文档
 
@@ -30,7 +30,7 @@
 
 对于这种小型开源项目，一般用Travis CI配置持续集成。
 
-有兴趣的同学请直接把 #3 分配给自己。
+有兴趣的同学请直接把 https://github.com/ThoughtWorks-Xi-an-Scala-Camp/scalaz-monad-factory/issues/3 分配给自己。
 
 ### 发布
 
@@ -38,7 +38,7 @@
 
 我们需要和ThoughtWorks总部联系以获得这些权限。
 
-有兴趣的同学请直接把 #6 分配给自己。
+有兴趣的同学请直接把 https://github.com/ThoughtWorks-Xi-an-Scala-Camp/scalaz-monad-factory/issues/6 分配给自己。
 
 ## 编码
 
