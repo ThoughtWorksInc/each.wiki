@@ -1,0 +1,43 @@
+### 开源项目配置
+
+#### 增加版权申明信息
+
+包括以下内容：
+
+* 增加`LICENSE`文件
+* 在所有源文件顶部增加版权申明的注释
+* 在`build.sbt`中增加版权相关配置
+
+#### 撰写文档
+
+首先，应增加`README.md`，其中包括以下内容：
+
+* 介绍`scalaz-monad-facory`的设计目的和动机
+* 提供简单的例子介绍`scalaz-monad-factory`的用法
+* 安装部署指南
+
+然后，还需要撰写并生成Scaladoc，上传到`gh-pages`分支。
+
+最后，如果有其他教程或者文档，也上传到`gh-pages`分支。
+
+#### 发布
+
+在我们完成全部功能后，我们会发布`scalaz-monad-factory`的第一个版本。届时我们可能会把仓库移到 https://github.com/thoughtworks 下，然后发布到sonatype仓库和Maven中心仓库。
+
+我们需要和ThoughtWorks总部联系以获得这些权限。
+
+### 编码
+
+目前的原型已经能支持Scala大概一半的语法。但目前只有两个测试用例。
+
+#### 已有功能的测试用例
+
+对于现在已经支持的功能，我们需要补充测试用例。为了编写测试用例，你需要学习Scala基本语法，以及scalaz。
+
+这些功能包括：if语句、方法调用、代码块、`val`和`var`变量申明、`try`语句、`new`表达式、变量引用、`this`、`super`、`import`等。
+
+#### 新功能的测试用例和实现
+
+对于现在不支持的功能，我们需要先编写测试用例，然后补上实现。你需要学习Scala基本语法、scalaz、宏、以及`scalaz-monad-factory`本身的代码组织方式。
+
+这些功能包括：`class` / `object` / `def` 、`while`语句、`=`赋值语句、`match`/`case`语句、注解、`return`语句、`throw`语句。
