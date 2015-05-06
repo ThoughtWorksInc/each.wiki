@@ -10,6 +10,8 @@
 * 在所有源文件顶部增加版权申明的注释
 * 在`build.sbt`中增加版权相关配置
 
+有兴趣的同学请直接把 #4 分配给自己。
+
 ### 撰写文档
 
 首先，应增加`README.md`，其中包括以下内容：
@@ -22,11 +24,21 @@
 
 最后，如果有其他教程或者文档，也上传到`gh-pages`分支。
 
+有兴趣的同学请在 https://github.com/ThoughtWorks-Xi-an-Scala-Camp/scalaz-monad-factory/labels/documentation 中领取某个任务。
+
+### 持续集成
+
+对于这种小型开源项目，一般用Travis CI配置持续集成。
+
+有兴趣的同学请直接把 #3 分配给自己。
+
 ### 发布
 
 在我们完成全部功能后，我们会发布`scalaz-monad-factory`的第一个版本。届时我们可能会把仓库移到 https://github.com/thoughtworks 下，然后发布到sonatype仓库和Maven中心仓库。
 
 我们需要和ThoughtWorks总部联系以获得这些权限。
+
+有兴趣的同学请直接把 #6 分配给自己。
 
 ## 编码
 
