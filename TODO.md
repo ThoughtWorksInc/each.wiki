@@ -24,7 +24,7 @@
 
 最后，如果有其他教程或者文档，也上传到`gh-pages`分支。
 
-有兴趣的同学请在 https://github.com/ThoughtWorks-Xi-an-Scala-Camp/scalaz-monad-factory/labels/documentation 中领取某个任务。
+有兴趣的同学请在 https://github.com/ThoughtWorks-Xi-an-Scala-Camp/scalaz-monad-factory/labels/documentation 中领取任务。
 
 ### 持续集成
 
@@ -50,8 +50,12 @@
 
 这些功能包括：if语句、方法调用、代码块、`val`和`var`变量申明、`try`语句、`new`表达式、变量引用、`this`、`super`、`import`等。
 
+有兴趣的同学请在 https://github.com/ThoughtWorks-Xi-an-Scala-Camp/scalaz-monad-factory/labels/test%20case 中领取任务。
+
 ### 新功能的测试用例和实现
 
-对于现在不支持的功能，我们需要先编写测试用例，然后补上实现。你需要学习Scala基本语法、scalaz、宏、以及`scalaz-monad-factory`本身的代码组织方式。
+对于现在不支持的功能，我们需要先编写测试用例，然后补上实现。你需要学习Scala基本语法、scalaz、宏、以及`Transformer.scala`文件内部代码的组织方式。
 
 这些功能包括：`class` / `object` / `def` 、`while`语句、`=`赋值语句、`match`/`case`语句、注解、`return`语句、`throw`语句。
+
+有兴趣的同学请在 https://github.com/ThoughtWorks-Xi-an-Scala-Camp/scalaz-monad-factory/labels/task 中领取任务。
