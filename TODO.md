@@ -2,7 +2,7 @@
 
 ## 讨论
 
-目前我们需要给几个主要方法改名，该改叫什么呢？还请踊跃发言：https://github.com/ThoughtWorks-Xi-an-Scala-Camp/scalaz-monad-factory/issues/1
+目前我们需要给几个主要方法改名。该改叫什么呢？还请踊跃发言：https://github.com/ThoughtWorks-Xi-an-Scala-Camp/scalaz-monad-factory/issues/1
 
 此外，对本项目的API设计有想法的同学，请随时建立新的issue进行讨论。
 
