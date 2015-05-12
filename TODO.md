@@ -8,19 +8,19 @@
 
 ## 开源项目配置
 
-### 增加版权申明信息
+### 添加版权申明信息
 
 包括以下内容：
 
-* 增加`LICENSE`文件
-* 在所有源文件顶部增加版权申明的注释
-* 在`build.sbt`中增加版权相关配置
+* 添加`LICENSE`文件
+* 在所有源文件顶部添加版权申明的注释
+* 在`build.sbt`中添加版权相关配置
 
 有兴趣的同学请直接把 https://github.com/ThoughtWorks-Xi-an-Scala-Camp/scalaz-monad-factory/issues/4 分配给自己。
 
 ### 撰写文档
 
-首先，应增加`README.md`，其中包括以下内容：
+首先，应添加`README.md`，其中包括以下内容：
 
 * 介绍`scalaz-monad-facory`的设计目的和动机
 * 提供简单的例子介绍`scalaz-monad-factory`的用法
