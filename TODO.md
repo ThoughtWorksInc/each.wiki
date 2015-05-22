@@ -2,7 +2,7 @@
 
 ## 讨论
 
-目前我们需要给几个主要方法改名。该改叫什么呢？还请踊跃发言：https://github.com/ThoughtWorks-Xi-an-Scala-Camp/scalaz-monad-factory/issues/1
+目前我们需要给几个主要方法改名。该改叫什么呢？还请踊跃发言：https://github.com/ThoughtWorksInc/scalaz-monad-factory/issues/1
 
 此外，对本项目的API设计有想法的同学，请随时建立新的issue进行讨论。
 
@@ -16,7 +16,7 @@
 * 在所有源文件顶部添加版权申明的注释
 * 在`build.sbt`中添加版权相关配置
 
-有兴趣的同学请直接把 https://github.com/ThoughtWorks-Xi-an-Scala-Camp/scalaz-monad-factory/issues/4 分配给自己。
+有兴趣的同学请直接把 https://github.com/ThoughtWorksInc/scalaz-monad-factory/issues/4 分配给自己。
 
 ### 撰写文档
 
@@ -30,13 +30,13 @@
 
 最后，如果有其他教程或者文档，也上传到`gh-pages`分支。
 
-有兴趣的同学请在 https://github.com/ThoughtWorks-Xi-an-Scala-Camp/scalaz-monad-factory/labels/documentation 中领取任务。
+有兴趣的同学请在 https://github.com/ThoughtWorksInc/scalaz-monad-factory/labels/documentation 中领取任务。
 
 ### 持续集成
 
 对于这种小型开源项目，一般用Travis CI配置持续集成。
 
-有兴趣的同学请直接把 https://github.com/ThoughtWorks-Xi-an-Scala-Camp/scalaz-monad-factory/issues/3 分配给自己。
+有兴趣的同学请直接把 https://github.com/ThoughtWorksInc/scalaz-monad-factory/issues/3 分配给自己。
 
 ### 发布
 
@@ -44,7 +44,7 @@
 
 我们需要和ThoughtWorks总部联系以获得这些权限。
 
-有兴趣的同学请直接把 https://github.com/ThoughtWorks-Xi-an-Scala-Camp/scalaz-monad-factory/issues/6 分配给自己。
+有兴趣的同学请直接把 https://github.com/ThoughtWorksInc/scalaz-monad-factory/issues/6 分配给自己。
 
 ## 编码
 
@@ -58,7 +58,7 @@
 
 这些功能包括：if语句、方法调用、代码块、`val`和`var`变量申明、`try`语句、`new`表达式、变量引用、`this`、`super`、`import`等。
 
-有兴趣的同学请在 https://github.com/ThoughtWorks-Xi-an-Scala-Camp/scalaz-monad-factory/labels/test%20case 中领取任务。
+有兴趣的同学请在 https://github.com/ThoughtWorksInc/scalaz-monad-factory/labels/test%20case 中领取任务。
 
 ### 新功能的测试用例和实现
 
@@ -68,4 +68,4 @@
 
 这些功能包括：`class` / `object` / `def` 、`while`语句、`=`赋值语句、`match`/`case`语句、注解、`return`语句、`throw`语句。
 
-有兴趣的同学请在 https://github.com/ThoughtWorks-Xi-an-Scala-Camp/scalaz-monad-factory/labels/task 中领取任务。
+有兴趣的同学请在 https://github.com/ThoughtWorksInc/scalaz-monad-factory/labels/task 中领取任务。
